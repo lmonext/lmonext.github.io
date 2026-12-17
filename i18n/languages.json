@@ -1,0 +1,23 @@
+{
+  "default": "de",
+  "fallback": [
+    "en",
+    "de"
+  ],
+  "languages": [
+    {
+      "code": "de",
+      "name": "Deutsch",
+      "flag": "de",
+      "enabled": true,
+      "content": true
+    },
+    {
+      "code": "en",
+      "name": "English",
+      "flag": "gb",
+      "enabled": true,
+      "content": false
+    }
+  ]
+}

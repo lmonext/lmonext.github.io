@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title data-i18n="brand.page_title">LMOnext - Hilfe & Dokumentation</title>
+    <link href="assets/vendor/bootstrap/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="assets/vendor/bootstrap-icons/bootstrap-icons.min.css">
+    <link rel="stylesheet" href="assets/vendor/flag-icons/css/flag-icons.min.css">
+    <link rel="stylesheet" href="assets/css/style.css">
+    <link rel="stylesheet" href="assets/css/addon-submenu.css">
+</head>
+<body>
+
+    <!-- ═══════════════════════════════════════════════════════ NAVBAR -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-primary sticky-top">
+        <div class="container-lg">
+
+            <!-- Brand -->
+            <a class="navbar-brand fw-bold" href="#home" data-page="home">
+                <i class="bi bi-book"></i>
+                <span data-i18n="brand.title">LMOnext Hilfe</span>
+            </a>
+
+            <!-- Mobile: language flags + burger (right-aligned) -->
+            <div class="d-flex align-items-center gap-2 d-lg-none">
+                <div class="btn-group lang-switch" role="group" aria-label="Language"></div>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Navigation öffnen">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+            </div>
+
+            <!-- Collapsible nav -->
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+
+                    <!-- Home -->
+                    <li class="nav-item">
+                        <a class="nav-link" href="#home" data-page="home">
+                            <i class="bi bi-house"></i>
+                            <span data-i18n="nav.home">Home</span>
+                        </a>
+                    </li>
+
+                    <!-- Dokumentation dropdown -->
+                    <li class="nav-item dropdown">
+                        <!-- Desktop: text part navigates to docs page; chevron opens dropdown -->
+                        <a href="#docs" data-page="docs"
+                           class="nav-link d-none d-lg-inline-flex align-items-center pe-1 text-white text-decoration-none">
+                            <i class="bi bi-file-text me-1"></i>
+                            <span data-i18n="nav.docs">Dokumentation</span>
+                        </a>
+                        <a href="#" id="docsDropdown" role="button"
+                           data-bs-toggle="dropdown" aria-expanded="false"
+                           class="nav-link dropdown-toggle dropdown-toggle-split d-none d-lg-inline-flex px-1">
+                            <span class="visually-hidden">Dropdown öffnen</span>
+                        </a>
+                        <!-- Mobile: single toggle, no page load -->
+                        <a class="nav-link dropdown-toggle d-lg-none" href="#"
+                           data-bs-toggle="dropdown" aria-expanded="false">
+                            <i class="bi bi-file-text me-1"></i>
+                            <span data-i18n="nav.docs">Dokumentation</span>
+                        </a>
+
+                        <ul class="dropdown-menu" aria-labelledby="docsDropdown">
+                            <li class="d-lg-none"><a class="dropdown-item fw-semibold" href="#docs" data-page="docs" data-i18n="nav.docs_page">Dokumentation (Übersicht)</a></li>
+                            <li class="d-lg-none"><hr class="dropdown-divider"></li>
+                            <li><a class="dropdown-item" href="#getting-started" data-page="getting-started" data-i18n="nav.getting_started">Erste Schritte</a></li>
+                            <li><a class="dropdown-item" href="#admin-area" data-page="admin-area" data-i18n="nav.admin_area">Adminbereich</a></li>
+                            <li><a class="dropdown-item" href="#leagues" data-page="leagues" data-i18n="nav.leagues">Ligen</a></li>
+                            <li><a class="dropdown-item" href="#teams" data-page="teams" data-i18n="nav.teams">Teams (global)</a></li>
+                            <li><a class="dropdown-item" href="#import-export" data-page="import-export" data-i18n="nav.import_export">Import und Export</a></li>
+                            <li><a class="dropdown-item" href="#archive" data-page="archive" data-i18n="nav.archive">Archiv</a></li>
+                            <li><a class="dropdown-item" href="#users" data-page="users" data-i18n="nav.users">Benutzer und Sicherheit</a></li>
+                            <li><a class="dropdown-item" href="#maintenance" data-page="maintenance" data-i18n="nav.maintenance">Wartung und Backup</a></li>
+                            <li><a class="dropdown-item" href="#settings" data-page="settings" data-i18n="nav.settings">Einstellungen</a></li>
+                            <li><a class="dropdown-item" href="#customization" data-page="customization" data-i18n="nav.customization">Anpassung und Templates</a></li>
+                            <li><a class="dropdown-item" href="#addon-development" data-page="addon-development" data-i18n="nav.addon_development">Addons entwickeln</a></li>
+                            <li><a class="dropdown-item" href="#faq" data-page="faq" data-i18n="nav.faq">Häufige Fragen</a></li>
+                            <li><hr class="dropdown-divider"></li>
+                            <li><h6 class="dropdown-header" data-i18n="nav.addons">Addons</h6></li>
+                            <li><a class="dropdown-item" href="#addons" data-page="addons" data-i18n="nav.addons_overview">Übersicht</a></li>
+                            <li><a class="dropdown-item" href="#addon-manager" data-page="addon-manager">Addon-Manager</a></li>
+                            <li><a class="dropdown-item" href="#addon-ewige-tabelle" data-page="addon-ewige-tabelle">Ewige Tabelle</a></li>
+                            <li><a class="dropdown-item" href="#addon-mini-tables" data-page="addon-mini-tables">Mini-Tabelle</a></li>
+                            <li><a class="dropdown-item" href="#addon-mininext" data-page="addon-mininext">Mini-Next</a></li>
+                            <li><a class="dropdown-item" href="#addon-player" data-page="addon-player">Spielerstatistik (Player)</a></li>
+                            <li><a class="dropdown-item" href="#addon-relegation" data-page="addon-relegation">Relegation</a></li>
+                            <li><a class="dropdown-item" href="#addon-tabellenrechner" data-page="addon-tabellenrechner">Tabellenrechner</a></li>
+                            <li><a class="dropdown-item" href="#addon-liga-klassen-rekorde" data-page="addon-liga-klassen-rekorde">Liga-Klassen und Rekorde</a></li>
+                            <li><a class="dropdown-item" href="#addon-liga-notizen" data-page="addon-liga-notizen">Liga-Notizen</a></li>
+                            <li><a class="dropdown-item" href="#addon-pdf-export" data-page="addon-pdf-export">PDF-Export</a></li>
+                            <li><a class="dropdown-item" href="#addon-template-studio" data-page="addon-template-studio">Template-Studio</a></li>
+                            <li><a class="dropdown-item" href="#addon-team-notizen" data-page="addon-team-notizen">Team-Notizen</a></li>
+                            <li><a class="dropdown-item" href="#addon-teamvergleich" data-page="addon-teamvergleich">Teamvergleich</a></li>
+                            <li><a class="dropdown-item" href="#addon-ticker" data-page="addon-ticker">Newsticker</a></li>
+                            <li><a class="dropdown-item" href="#addon-tipp" data-page="addon-tipp">Tippspiel</a></li>
+                            <li><a class="dropdown-item" href="#addon-translator" data-page="addon-translator">Translator (Übersetzungen)</a></li>
+                            <li><a class="dropdown-item" href="#addon-viewer" data-page="addon-viewer">Viewer</a></li>
+                        </ul>
+                    </li>
+
+                    <!-- Language switcher (Desktop only — mobile version is above the burger) -->
+                    <li class="nav-item d-none d-lg-flex align-items-center ms-2">
+                        <div class="btn-group lang-switch" role="group" aria-label="Language"></div>
+                    </li>
+
+                </ul>
+            </div><!-- /.navbar-collapse -->
+
+        </div>
+    </nav>
+
+    <!-- ═══════════════════════════════════════════════════════ MAIN -->
+    <main class="container-lg my-5">
+        <div class="row">
+
+            <!-- Desktop Sidebar -->
+            <nav class="col-lg-3 mb-4 d-none d-lg-block" aria-label="Seitennavigation">
+                <div class="list-group sticky-top sidebar-nav" style="top: 80px;">
+
+                    <a href="#home" class="list-group-item list-group-item-action" data-page="home">
+                        <i class="bi bi-house"></i>
+                        <span data-i18n="sidebar.home">Home</span>
+                    </a>
+
+                    <a href="#getting-started" class="list-group-item list-group-item-action" data-page="getting-started">
+                        <i class="bi bi-rocket"></i>
+                        <span data-i18n="sidebar.getting_started">Erste Schritte</span>
+                    </a>
+
+                    <a href="#admin-area" class="list-group-item list-group-item-action" data-page="admin-area">
+                        <i class="bi bi-speedometer2"></i>
+                        <span data-i18n="sidebar.admin_area">Adminbereich</span>
+                    </a>
+
+                    <a href="#leagues" class="list-group-item list-group-item-action" data-page="leagues">
+                        <i class="bi bi-trophy"></i>
+                        <span data-i18n="sidebar.leagues">Ligen</span>
+                    </a>
+
+                    <a href="#teams" class="list-group-item list-group-item-action" data-page="teams">
+                        <i class="bi bi-people"></i>
+                        <span data-i18n="sidebar.teams">Teams (global)</span>
+                    </a>
+
+                    <a href="#import-export" class="list-group-item list-group-item-action" data-page="import-export">
+                        <i class="bi bi-arrow-left-right"></i>
+                        <span data-i18n="sidebar.import_export">Import und Export</span>
+                    </a>
+
+                    <a href="#archive" class="list-group-item list-group-item-action" data-page="archive">
+                        <i class="bi bi-archive"></i>
+                        <span data-i18n="sidebar.archive">Archiv</span>
+                    </a>
+
+                    <a href="#users" class="list-group-item list-group-item-action" data-page="users">
+                        <i class="bi bi-shield-lock"></i>
+                        <span data-i18n="sidebar.users">Benutzer und Sicherheit</span>
+                    </a>
+
+                    <a href="#maintenance" class="list-group-item list-group-item-action" data-page="maintenance">
+                        <i class="bi bi-tools"></i>
+                        <span data-i18n="sidebar.maintenance">Wartung und Backup</span>
+                    </a>
+
+                    <a href="#settings" class="list-group-item list-group-item-action" data-page="settings">
+                        <i class="bi bi-sliders"></i>
+                        <span data-i18n="sidebar.settings">Einstellungen</span>
+                    </a>
+
+                    <a href="#customization" class="list-group-item list-group-item-action" data-page="customization">
+                        <i class="bi bi-palette"></i>
+                        <span data-i18n="sidebar.customization">Anpassung und Templates</span>
+                    </a>
+
+                    <a href="#addon-development" class="list-group-item list-group-item-action" data-page="addon-development">
+                        <i class="bi bi-code-slash"></i>
+                        <span data-i18n="sidebar.addon_development">Addons entwickeln</span>
+                    </a>
+
+                    <a href="#faq" class="list-group-item list-group-item-action" data-page="faq">
+                        <i class="bi bi-question-circle"></i>
+                        <span data-i18n="sidebar.faq">Häufige Fragen</span>
+                    </a>
+
+                    <!-- Addons Toggle -->
+                    <a href="#" class="list-group-item list-group-item-action addon-toggle"
+                       id="addons-toggle" aria-expanded="false" aria-controls="addons-submenu">
+                        <i class="bi bi-puzzle"></i>
+                        <span data-i18n="sidebar.addons">Addons</span>
+                        <i class="bi bi-chevron-down addon-chevron ms-auto" aria-hidden="true"></i>
+                    </a>
+
+                    <div class="addon-submenu" id="addons-submenu" aria-hidden="true">
+
+                        <a href="#addons" class="list-group-item list-group-item-action addon-item" data-page="addons">
+                            <i class="bi bi-grid"></i>
+                            <span data-i18n="sidebar.addons_overview">Übersicht</span>
+                        </a>
+
+                        <a href="#addon-manager" class="list-group-item list-group-item-action addon-item" data-page="addon-manager"><i class="bi bi-puzzle"></i> Addon-Manager</a>
+                        <a href="#addon-ewige-tabelle" class="list-group-item list-group-item-action addon-item" data-page="addon-ewige-tabelle"><i class="bi bi-table"></i> Ewige Tabelle</a>
+                        <a href="#addon-mini-tables" class="list-group-item list-group-item-action addon-item" data-page="addon-mini-tables"><i class="bi bi-table"></i> Mini-Tabelle</a>
+                        <a href="#addon-mininext" class="list-group-item list-group-item-action addon-item" data-page="addon-mininext"><i class="bi bi-calendar-event"></i> Mini-Next</a>
+                        <a href="#addon-player" class="list-group-item list-group-item-action addon-item" data-page="addon-player"><i class="bi bi-person-lines-fill"></i> Spielerstatistik (Player)</a>
+                        <a href="#addon-relegation" class="list-group-item list-group-item-action addon-item" data-page="addon-relegation"><i class="bi bi-arrow-down-up"></i> Relegation</a>
+                        <a href="#addon-tabellenrechner" class="list-group-item list-group-item-action addon-item" data-page="addon-tabellenrechner"><i class="bi bi-calculator"></i> Tabellenrechner</a>
+                        <a href="#addon-liga-klassen-rekorde" class="list-group-item list-group-item-action addon-item" data-page="addon-liga-klassen-rekorde"><i class="bi bi-trophy"></i> Liga-Klassen und Rekorde</a>
+                        <a href="#addon-liga-notizen" class="list-group-item list-group-item-action addon-item" data-page="addon-liga-notizen"><i class="bi bi-journal-text"></i> Liga-Notizen</a>
+                        <a href="#addon-pdf-export" class="list-group-item list-group-item-action addon-item" data-page="addon-pdf-export"><i class="bi bi-file-earmark-pdf"></i> PDF-Export</a>
+                        <a href="#addon-template-studio" class="list-group-item list-group-item-action addon-item" data-page="addon-template-studio"><i class="bi bi-palette"></i> Template-Studio</a>
+                        <a href="#addon-team-notizen" class="list-group-item list-group-item-action addon-item" data-page="addon-team-notizen"><i class="bi bi-journal-bookmark"></i> Team-Notizen</a>
+                        <a href="#addon-teamvergleich" class="list-group-item list-group-item-action addon-item" data-page="addon-teamvergleich"><i class="bi bi-arrow-left-right"></i> Teamvergleich</a>
+                        <a href="#addon-ticker" class="list-group-item list-group-item-action addon-item" data-page="addon-ticker"><i class="bi bi-newspaper"></i> Newsticker</a>
+                        <a href="#addon-tipp" class="list-group-item list-group-item-action addon-item" data-page="addon-tipp"><i class="bi bi-bullseye"></i> Tippspiel</a>
+                        <a href="#addon-translator" class="list-group-item list-group-item-action addon-item" data-page="addon-translator"><i class="bi bi-translate"></i> Translator (Übersetzungen)</a>
+                        <a href="#addon-viewer" class="list-group-item list-group-item-action addon-item" data-page="addon-viewer"><i class="bi bi-eye"></i> Viewer</a>
+                        
+                    </div>
+
+                </div>
+            </nav>
+
+            <!-- Content Area -->
+            <article class="col-lg-9">
+                <div id="content" class="content-area">
+                    <!-- Content loaded here -->
+                </div>
+            </article>
+
+        </div>
+    </main>
+
+    <!-- ═══════════════════════════════════════════════════════ FOOTER -->
+    <footer class="bg-primary text-white py-4 mt-5">
+        <div class="container-lg">
+            <div class="row">
+                <div class="col-md-6">
+                    <p>&copy; 2026 <a href="https://www.liga-manager-online.org/lmonext/" class="text-white" target="_blank" rel="noopener">LMOnext</a> · <a href="https://github.com/lmonext/core" class="text-white" target="_blank" rel="noopener">GitHub</a></p>
+                </div>
+                <div class="col-md-6 text-md-end">
+                    <p data-i18n="footer.version">Version 4.0+</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="assets/vendor/bootstrap/bootstrap.bundle.min.js"></script>
+    <script src="assets/vendor/marked/marked.min.js"></script>
+    <script src="assets/js/i18n.js"></script>
+    <script src="assets/js/app.js"></script>
+
+    <!-- Close navbar on item click (mobile) -->
+    <script>
+        document.addEventListener('DOMContentLoaded', function () {
+            var navbarCollapse = document.getElementById('navbarNav');
+            var bsCollapse = bootstrap.Collapse.getOrCreateInstance(navbarCollapse, { toggle: false });
+
+            // Close the navbar only when a final destination is chosen:
+            // dropdown-items or direct nav-links that are NOT dropdown-toggles.
+            navbarCollapse.addEventListener('click', function (e) {
+                var link = e.target.closest('a, button');
+                if (!link) return;
+                // Skip dropdown toggles — they should open the submenu, not close the navbar
+                if (link.hasAttribute('data-bs-toggle') && link.getAttribute('data-bs-toggle') === 'dropdown') return;
+                // Skip the navbar-toggler itself
+                if (link.classList.contains('navbar-toggler')) return;
+                // Close for everything else (nav-links with data-page, dropdown-items)
+                if (link.hasAttribute('data-page') || link.classList.contains('dropdown-item')) {
+                    bsCollapse.hide();
+                }
+            });
+        });
+    </script>
+
+</body>
+</html>

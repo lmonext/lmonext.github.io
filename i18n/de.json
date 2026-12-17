@@ -1,0 +1,50 @@
+{
+  "brand": {
+    "title": "LMOnext Hilfe",
+    "page_title": "LMOnext - Hilfe & Dokumentation"
+  },
+  "nav": {
+    "home": "Home",
+    "docs": "Dokumentation",
+    "addons": "Addons",
+    "addons_overview": "Übersicht",
+    "addons_extern": "Externe Addons",
+    "docs_page": "Dokumentation (Übersicht)",
+    "getting_started": "Erste Schritte",
+    "admin_area": "Adminbereich",
+    "leagues": "Ligen",
+    "teams": "Teams (global)",
+    "import_export": "Import und Export",
+    "archive": "Archiv",
+    "users": "Benutzer und Sicherheit",
+    "maintenance": "Wartung und Backup",
+    "settings": "Einstellungen",
+    "customization": "Anpassung und Templates",
+    "addon_development": "Addons entwickeln",
+    "faq": "Häufige Fragen"
+  },
+  "sidebar": {
+    "home": "Home",
+    "addons": "Addons",
+    "addons_overview": "Übersicht",
+    "addons_builtin": "Mitgeliefert",
+    "addons_extern": "Externe Addons",
+    "getting_started": "Erste Schritte",
+    "admin_area": "Adminbereich",
+    "leagues": "Ligen",
+    "teams": "Teams (global)",
+    "import_export": "Import und Export",
+    "archive": "Archiv",
+    "users": "Benutzer und Sicherheit",
+    "maintenance": "Wartung und Backup",
+    "settings": "Einstellungen",
+    "customization": "Anpassung und Templates",
+    "addon_development": "Addons entwickeln",
+    "faq": "Häufige Fragen"
+  },
+  "footer": {
+    "version": "LMOnext · PHP 8.2+ · MariaDB"
+  },
+  "loading": "Wird geladen...",
+  "fallback_notice": "Diese Seite ist in der gewählten Sprache noch nicht verfügbar. Angezeigt wird die deutsche Version."
+}
