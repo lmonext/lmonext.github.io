@@ -1,5 +1,7 @@
 # LMOnext-Hilfe
 
+**Hilfe ansehen:** [https://lmonext.github.io/](https://lmonext.github.io/)
+
 Statische, mehrsprachig vorbereitete Hilfe für [LMOnext](https://github.com/lmonext/core). `index.html` lädt die Seiten als Markdown aus `pages/<sprache>/` und rendert sie im Browser (Aufbau wie die LMO-Hilfe).
 
 **Wichtig:** Die Seiten werden per `fetch` geladen. Auf einem Webserver funktioniert das, beim Öffnen per Doppelklick (`file://`) nicht.
