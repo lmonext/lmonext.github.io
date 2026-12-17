@@ -21,7 +21,8 @@
     "settings": "Einstellungen",
     "customization": "Anpassung und Templates",
     "addon_development": "Addons entwickeln",
-    "faq": "Häufige Fragen"
+    "faq": "Häufige Fragen",
+    "dropdown_open": "Dropdown öffnen"
   },
   "sidebar": {
     "home": "Home",

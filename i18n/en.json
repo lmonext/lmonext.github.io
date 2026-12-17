@@ -19,7 +19,10 @@
     "users": "Users and security",
     "maintenance": "Maintenance and backup",
     "settings": "Settings",
-    "customization": "Customization and templates"
+    "customization": "Customization and templates",
+    "addon_development": "Developing addons",
+    "faq": "FAQ",
+    "dropdown_open": "Open dropdown"
   },
   "sidebar": {
     "home": "Home",
@@ -36,7 +39,9 @@
     "users": "Users and security",
     "maintenance": "Maintenance and backup",
     "settings": "Settings",
-    "customization": "Customization and templates"
+    "customization": "Customization and templates",
+    "addon_development": "Developing addons",
+    "faq": "FAQ"
   },
   "footer": {
     "version": "LMOnext · PHP 8.2+ · MariaDB"

@@ -46,7 +46,7 @@ Templates gelten **für die ganze Installation**. Besucher können sie nur wechs
 - LMOnext ab Version 1.9.0.
 - Der Ordner `template/` muss für den Webserver **beschreibbar** sein, ebenso `store/` (dort liegen die Sicherungen).
 - Für Export und Import braucht der Server die PHP-Erweiterung **zip**.
-- Die ZIP-Datei lädst du im Adminbereich unter **Addons** hoch und aktivierst sie (siehe [Addon-Manager](#addon-addon-manager)). Danach erscheint **Template-Studio** im Menü.
+- Die ZIP-Datei lädst du im Adminbereich unter **Addons** hoch und aktivierst sie (siehe [Addon-Manager](#addon-manager)). Danach erscheint **Template-Studio** im Menü.
 
 Ist `template/` nicht beschreibbar, zeigt das Studio einen Hinweis. Neue Templates und Änderungen sind dann erst nach dem Setzen der Schreibrechte möglich.
 

@@ -11,7 +11,7 @@ Lokal testen: `python3 -m http.server` im Ordner starten und `http://localhost:8
 
 ## Stand
 
-Deutsch ist die Hauptsprache. Englisch ist in der Oberfläche vorbereitet; fehlende englische Seiten werden mit Hinweis auf Deutsch angezeigt.
+Deutsch ist die Hauptsprache. Alle Seiten gibt es auch auf Englisch (`pages/en/`). Fehlt einmal eine englische Seite, wird sie mit Hinweis auf Deutsch angezeigt.
 
 | Kapitel | Stand |
 |---|---|
@@ -22,7 +22,7 @@ Deutsch ist die Hauptsprache. Englisch ist in der Oberfläche vorbereitet; fehle
 | Teams | geschrieben |
 | Import/Export, Archiv | geschrieben |
 | Benutzer, Wartung, Einstellungen, Anpassung | geschrieben |
-| Update (in „Erste Schritte“), Häufige Fragen, Addons entwickeln | geschrieben (nur Deutsch) |
+| Update (in „Erste Schritte“), Häufige Fragen, Addons entwickeln | geschrieben |
 
 ## Neue Seite hinzufügen
 
@@ -54,7 +54,7 @@ To test locally, start `python3 -m http.server` in the folder and open `http://l
 
 ## Status
 
-German is the main language. English is prepared in the interface; missing English pages are shown in German with a notice.
+German is the main language. All pages are also available in English (`pages/en/`). If an English page is ever missing, it is shown in German with a notice.
 
 | Chapter | Status |
 |---|---|
@@ -65,7 +65,7 @@ German is the main language. English is prepared in the interface; missing Engli
 | Teams | written |
 | Import/export, archive | written |
 | Users, maintenance, settings, customization | written |
-| Update (in "Getting started"), FAQ, developing addons | written (German only) |
+| Update (in "Getting started"), FAQ, developing addons | written |
 
 ## Adding a new page
 
